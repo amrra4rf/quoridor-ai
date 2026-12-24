@@ -1,0 +1,108 @@
+{
+  "matchups": [
+    {
+      "agent_a": "random",
+      "agent_b": "hard",
+      "games": 50,
+      "wins_a": 0,
+      "wins_b": 50,
+      "draws": 0,
+      "win_rate_a": 0.0,
+      "win_rate_b": 100.0,
+      "avg_plies": 27.5,
+      "hard_avg_depth": 6.81,
+      "hard_max_time_ms": 1975.4,
+      "elapsed_s": 93.2
+    },
+    {
+      "agent_a": "greedy",
+      "agent_b": "hard",
+      "games": 50,
+      "wins_a": 0,
+      "wins_b": 50,
+      "draws": 0,
+      "win_rate_a": 0.0,
+      "win_rate_b": 100.0,
+      "avg_plies": 24.5,
+      "hard_avg_depth": 5.87,
+      "hard_max_time_ms": 1947.9,
+      "elapsed_s": 108.4
+    },
+    {
+      "agent_a": "greedy",
+      "agent_b": "medium",
+      "games": 50,
+      "wins_a": 0,
+      "wins_b": 50,
+      "draws": 0,
+      "win_rate_a": 0.0,
+      "win_rate_b": 100.0,
+      "avg_plies": 26.7,
+      "hard_avg_depth": 0.0,
+      "hard_max_time_ms": 0.0,
+      "elapsed_s": 10.4
+    },
+    {
+      "agent_a": "medium",
+      "agent_b": "hard",
+      "games": 50,
+      "wins_a": 9,
+      "wins_b": 40,
+      "draws": 1,
+      "win_rate_a": 18.0,
+      "win_rate_b": 80.0,
+      "avg_plies": 66.1,
+      "hard_avg_depth": 9.09,
+      "hard_max_time_ms": 1989.8,
+      "elapsed_s": 287.6
+    }
+  ],
+  "pruning": {
+    "num_positions": 20,
+    "depth": 3,
+    "minimax_avg_nodes": 1039.5,
+    "alphabeta_plain_avg_nodes": 238.0,
+    "alphabeta_opt_avg_nodes": 154.2,
+    "minimax_avg_ms": 70.0,
+    "alphabeta_plain_avg_ms": 22.1,
+    "alphabeta_opt_avg_ms": 15.9,
+    "ab_plain_reduction_pct": 77.1,
+    "ab_opt_reduction_pct": 85.2,
+    "opt_vs_plain_ab_reduction_pct": 35.2,
+    "id_avg_depth_overall": 6.4,
+    "id_avg_depth_by_phase": {
+      "opening": 6.0,
+      "midgame": 6.5,
+      "endgame": 7.0
+    },
+    "id_max_time_ms": 1927.6
+  },
+  "iterative_deepening_overall": {
+    "total_hard_moves": 2986,
+    "avg_depth": 7.88,
+    "min_depth": 1,
+    "max_depth": 14
+  },
+  "weight_sensitivity": {
+    "p0_pos": [
+      3,
+      4
+    ],
+    "p1_pos": [
+      5,
+      4
+    ],
+    "p0_dist": 5,
+    "p1_dist": 5,
+    "walls_left": [
+      5,
+      5
+    ],
+    "default_wall_weight": 2.2,
+    "default_move": "Move (4, 4)",
+    "default_score": -3.5,
+    "modified_wall_weight": 14.0,
+    "modified_move": "Move (4, 4)",
+    "modified_score": -3.5
+  }
+}
